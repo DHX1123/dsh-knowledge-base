@@ -1,0 +1,8 @@
+# dsh-knowledge-base bundle patch
+#
+# 一行 insert 挂载。entry 的 `name` 必须等于包名，client-modules 扫描才会把这
+# 个包的 `./client` 注册成浏览器半身。
+- insert:
+    - id: knowledge-base
+      name: 'dsh-knowledge-base'
+      config: {}
