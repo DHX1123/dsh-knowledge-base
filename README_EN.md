@@ -54,9 +54,22 @@ complete knowledge base inside:
 
 ## Install
 
+### With the dsh CLI (works today)
+
+```sh
+dsh plugin --profile web add github:DHX1123/dsh-knowledge-base
+```
+
+On the desktop client, replace `--profile` with your actual profile name (it is `desktop` here).
+
 ### Via the plugin marketplace
 
-Search for this repository in the dsh plugin marketplace, or use the GitHub spec:
+dshmarket's install endpoint only accepts sources present in the **awesome-dsh-plugin
+curated registry** — anything else is rejected with `plugin is not in the curated registry`.
+This repository is **not listed yet**, so it is neither searchable nor installable from the
+marketplace. Use the CLI path above for now. Getting listed requires a PR to
+[awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin); after that the
+one-click spec is:
 
 ```
 github:DHX1123/dsh-knowledge-base

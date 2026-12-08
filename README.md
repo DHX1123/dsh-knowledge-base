@@ -49,9 +49,21 @@ DSH 里做过的事很多，留下来的东西很少。会话滚过去，结论�
 
 ## 安装
 
+### 用 dsh CLI 安装（当前可用）
+
+```sh
+dsh plugin --profile web add github:DHX1123/dsh-knowledge-base
+```
+
+桌面端把 `--profile` 换成实际 profile 名（本机是 `desktop`）。
+
 ### 通过插件市场
 
-在 dsh 插件市场里搜索本仓库，或给出 GitHub 规格：
+dshmarket 的安装接口只接受 **awesome-dsh-plugin 精选库内的来源**
+（不在库内会直接返回 `plugin is not in the curated registry`）。
+本仓库**目前尚未收录**，所以市场里搜不到也装不了，请先用上面的 CLI 方式。
+需要向 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 提 PR
+收录后才能一键安装，spec 为：
 
 ```
 github:DHX1123/dsh-knowledge-base
